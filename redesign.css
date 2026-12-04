@@ -31,3 +31,37 @@ body{background:#fff;color:var(--ink);font-family:"DM Sans",sans-serif}
 
 /* Tirupati travel guide, pickup map, policy cards and mobile action bar */
 .policy-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.policy-card{background:#fff;border:1px solid #e9e2d2;border-radius:16px;padding:20px}.policy-card>b{display:block;color:#b18425;margin-bottom:9px}.policy-card p{margin:0;color:#596579;line-height:1.65;font-size:14px}.pickup-panel{display:grid;grid-template-columns:.85fr 1.15fr;gap:22px;align-items:stretch;background:#fff;border:1px solid #e9e2d2;border-radius:20px;padding:20px}.pickup-panel h3{font-size:23px;margin:8px 0}.pickup-panel p{color:#596579;line-height:1.7;margin-bottom:18px}.pickup-map{min-height:290px;border-radius:14px;overflow:hidden;background:#f3f1ec}.pickup-map iframe{width:100%;height:100%;min-height:290px;border:0}.destination-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.destination-grid article{overflow:hidden;background:#fff;border:1px solid #e9e2d2;border-radius:17px}.destination-grid img{display:block;width:100%;height:155px;object-fit:cover}.destination-grid article>div{padding:15px}.destination-grid h3{font-size:17px;margin:0 0 8px}.destination-grid p{font-size:13px;line-height:1.6;color:#596579;min-height:62px}.destination-grid a{font-weight:800;color:#9a711b;font-size:13px}.highlight-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.highlight-grid article{display:flex;flex-direction:column;gap:5px;padding:20px;background:#17233b;color:#fff;border-radius:16px}.highlight-grid strong{font-size:28px;color:#e2b84e}.highlight-grid small{color:#d5d9e1;font-size:12px}.mobile-action-bar{display:none}@media(max-width:760px){.policy-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pickup-panel{grid-template-columns:1fr}.pickup-map,.pickup-map iframe{min-height:230px}.destination-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.highlight-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mobile-action-bar{position:fixed;z-index:999;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:7px;background:#17233b;border:1px solid rgba(255,255,255,.14);border-radius:16px;box-shadow:0 8px 28px rgba(0,0,0,.24)}.mobile-action-bar a{text-align:center;text-decoration:none;padding:12px 5px;border-radius:11px;background:#f4c64e;color:#17233b;font-size:13px;font-weight:900}.mobile-action-bar a:nth-child(2){background:#238b51;color:#fff}body{padding-bottom:82px}}@media(max-width:420px){.policy-grid{grid-template-columns:1fr}.destination-grid img{height:125px}.destination-grid article>div{padding:12px}.destination-grid p{min-height:0}}
+
+/* SPORTY BLACK + YELLOW refresh — shared by Home, Bikes, About and Contact */
+:root{--gold:#ffc800;--navy:#101214;--ink:#17191c;--soft:#f4f4f1}
+body{background:#f3f3f0;color:#17191c}
+.header{background:#111315f5;border-bottom:1px solid #303236;box-shadow:0 8px 26px #0002}
+.header .brand-name b,.header .brand-name small{color:#fff}.header .brand-name strong{background:#ffc800;color:#111315}
+.header .brand-logo{background:#fff;border:2px solid #ffc800}
+.navlinks a{color:#f1f1ed}.navlinks a.active,.navlinks a:hover{background:#ffc800;color:#111315}.menu-toggle{color:#ffc800}
+.btn,.mini-btn{background:#ffc800;color:#111315;border:1px solid #ffc800;box-shadow:0 6px 18px #ffc80026;transition:transform .22s ease,box-shadow .22s ease,background .22s ease}
+.btn:hover,.mini-btn:hover{background:#ffda45;color:#111315;transform:translateY(-2px);box-shadow:0 10px 24px #ffc80035}
+.showcase{background-image:linear-gradient(90deg,#090b0df2 0%,#090b0dc9 42%,#090b0d35 100%),url("tirupati-hero.jpg");background-color:#101214}
+.showcase-copy .eyebrow,.showcase-copy h1,.showcase-copy>p,.place-mark{color:#fff}.showcase-copy h1 span{background:#ffc800;color:#111315}.showcase-copy .eyebrow{color:#ffc800}
+.home-secondary{background:transparent;color:#fff;border:1px solid #ffffff80}.home-secondary:hover{background:#fff;color:#111315}
+.home-welcome{color:#17191c}.home-welcome h2,.pagehero h1,.sectionhead h2,.band h2{color:#111315}
+.pagehero{background:linear-gradient(115deg,#111315 0%,#202327 72%,#30343a 100%);border-bottom:4px solid #ffc800}
+.pagehero .eyebrow{color:#ffc800}.pagehero h1,.pagehero .lead{color:#fff}.pagehero .highlight{color:#ffc800}
+.fleet-grid{gap:22px}.fleet-grid article{background:#17191c;color:#fff;border:1px solid #34383d;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px #11131514;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.fleet-grid article:hover{transform:translateY(-5px);border-color:#ffc800;box-shadow:0 18px 34px #11131526}
+.fleet-grid img{background:#fff;object-fit:contain;padding:10px}.fleet-grid h3{color:#fff}.fleet-grid small{color:#c5c8cc}.fleet-grid b{color:#ffc800}
+.mini-btn{display:inline-flex;align-items:center;justify-content:center;margin:4px 20px 0;padding:12px 17px;border-radius:8px;font-weight:900;text-decoration:none}
+.info-grid .info-card,.contactcard,.policy-card,.pickup-panel{background:#fff;border-color:#deded9}
+.contactcard .bigicon,.featureicon,.pill,.perk-icon{background:#ffc800;color:#111315}
+.band{background:#111315;color:#fff;border-top:3px solid #ffc800;border-bottom:3px solid #ffc800}
+.band h2,.band .eyebrow{color:#fff}.band h2 .highlight{color:#ffc800}.band p{color:#d8dadd}
+.footer{background:#090a0b;border-top:4px solid #ffc800}.footer .brand-name b,.footer .brand-name small{color:#fff}.footer .brand-name strong{background:#ffc800;color:#111315}
+.floating{background:#111315;border:2px solid #ffc800;color:#ffc800}
+.mobile-action-bar{background:#111315;border-color:#414449}.mobile-action-bar a{background:#ffc800;color:#111315}.mobile-action-bar a:nth-child(2){background:#238b51;color:#fff}
+.notice{background:#fff3bf;border-color:#e8c84b;color:#28251a}
+.home-hero .showcase-copy{animation:homeEnter .8s cubic-bezier(.2,.75,.25,1) both}
+.fleet-grid article,.contactcard,.feature,.info-card{animation:sportyRise .55s ease both}
+.fleet-grid article:nth-child(2){animation-delay:.05s}.fleet-grid article:nth-child(3){animation-delay:.1s}.fleet-grid article:nth-child(4){animation-delay:.15s}.fleet-grid article:nth-child(5){animation-delay:.2s}.fleet-grid article:nth-child(6){animation-delay:.25s}
+@keyframes sportyRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:620px){.header .navlinks{background:#111315;border-bottom:2px solid #ffc800}.header .navlinks a{color:#fff}.header .navlinks a.active,.header .navlinks a:hover{color:#111315}.showcase{background-image:linear-gradient(180deg,#090b0dd9 0%,#090b0d8c 60%,#090b0d35 100%),url("tirupati-hero.jpg");background-position:58% center}.fleet-grid article{border-radius:15px}.home-welcome{padding-left:20px;padding-right:20px}}
+@media(prefers-reduced-motion:reduce){.fleet-grid article,.contactcard,.feature,.info-card{animation:none!important}.fleet-grid article,.btn,.mini-btn{transition:none!important}}
